@@ -61,3 +61,14 @@ If not cloned, write the draft to the current working directory with
 - Keep sessions tight (45–90 minutes) so output is review-able as one PR.
 - After each session, summarize: what was articulated, what was deferred,
   what new questions emerged.
+
+## When invoked as /metawork:metawork-articulate
+
+The arguments the person typed follow the name.
+
+If no topic is provided, prompt for one (a pillar name, an integration point,
+a distinction to sharpen, a breakdown pattern, etc.).
+
+If `~/GitHub/metawork-methodology/` is not cloned, write the draft to the
+current working directory as `metawork-draft-<topic>.md` and instruct the
+user how to land it.

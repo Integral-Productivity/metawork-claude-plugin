@@ -55,3 +55,11 @@ Groups, in priority order. Record outcomes so the practice has a trail.
 
 A morning practice should be **light**: skip groups already checked today;
 don't push the user to handle more than 7±2 groups in one session.
+
+## When invoked as /metawork:metawork-morning
+
+The arguments the person typed follow the name.
+
+Honor optional filters (life domain, Horizons of Focus altitude, named subset).
+Skip groups already checked today.
+Cap at 7±2 groups per session.

@@ -21,7 +21,7 @@ and breakdowns.
 | Surface | Artifacts |
 |---|---|
 | Skills | `metawork-scholar`, `metawork-articulate`, `metawork-set-up`, `metawork-morning`, `metawork-retro`, `metawork-diagnose` |
-| Slash commands | `/metawork-set-up`, `/metawork-morning`, `/metawork-retro`, `/metawork-diagnose`, `/metawork-articulate` |
+| Slash commands | the skills `/metawork:metawork-set-up`, `/metawork:metawork-morning`, `/metawork:metawork-retro`, `/metawork:metawork-diagnose`, `/metawork:metawork-articulate` (each skill answers to its own name; there are no separate command files) |
 | Subagents | `metawork-scholar` (heavy Socratic teaching), `metawork-orchestrator` (multi-group operations) |
 | Backends (v1) | OmniFocus, markdown directory |
 | Backends (v2+ roadmap) | Obsidian vault, Things, Todoist, Notion |
