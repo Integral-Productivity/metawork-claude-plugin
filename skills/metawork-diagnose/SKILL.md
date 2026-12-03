@@ -153,3 +153,12 @@ user is deciding. Supply that altitude.
 | Developmental pressure beyond Meta Work scope | `vertical-development-scholarship` |
 | Inner-work breakdown (e.g., parts conflict surfacing) | (deferred to v2; for now: `positive-disintegration-scholar` for adjacent reading) |
 | AI-session friction (this conversation, not the Meta Work) | `ai-session-kaizen-retro` |
+
+## When invoked as /metawork:metawork-diagnose
+
+The arguments the person typed follow the name.
+
+If the symptom isn't clear, prompt for a one-line description of what's
+slipping. Hand off to `daily-kaizen-audit`, `lean-thinking-praxis`, or
+`vertical-development-scholarship` when the diagnosis indicates the root
+cause sits outside Meta Work's lane.

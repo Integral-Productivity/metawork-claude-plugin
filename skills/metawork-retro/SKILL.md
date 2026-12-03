@@ -54,3 +54,11 @@ what to investigate.
 - Practice tuning → `daily-kaizen-audit`
 - Session-level retro (the AI conversation itself, not Meta Work) →
   `ai-session-kaizen-retro` (already in the user's skill ecosystem)
+
+## When invoked as /metawork:metawork-retro
+
+The arguments the person typed follow the name.
+
+If no context window is provided, default to "today."
+Route to `metawork-diagnose`, `lean-thinking-praxis`, or `daily-kaizen-audit`
+where the retro surfaces a pattern that warrants it.

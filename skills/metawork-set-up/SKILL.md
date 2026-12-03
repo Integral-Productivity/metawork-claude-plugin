@@ -100,3 +100,11 @@ health monitoring setup, habits — persisted to the user's backend.
   (e.g., "Polarity Management"), redirect to `metawork-scholar` first.
 - If the user struggles with the developmental-altitude axis, offer
   `vertical-development-scholarship` for a deeper exploration.
+
+## When invoked as /metawork:metawork-set-up
+
+The arguments the person typed follow the name.
+
+If no subject is provided, the skill should prompt for one.
+If `~/.metawork/config.json` doesn't exist, the skill should bootstrap it
+before doing anything else.
